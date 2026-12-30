@@ -8,3 +8,7 @@ __pycache__/
 data/raw/*.xlsx
 data/raw/*.csv
 data/processed/
+.ruff_cache/
+.pytest_cache/
+metastore_db/
+spark-warehouse/

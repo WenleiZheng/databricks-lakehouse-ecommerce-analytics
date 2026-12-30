@@ -12,7 +12,6 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-
 DATA_URL = "https://archive.ics.uci.edu/ml/machine-learning-databases/00352/Online%20Retail.xlsx"
 DEFAULT_OUTPUT = Path("data/raw/online_retail.csv")
 

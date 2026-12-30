@@ -1,3 +1,8 @@
-pandas>=2.0.0
-openpyxl>=3.1.0
-requests>=2.31.0
+# Local run only. On Databricks, Spark and Delta come with the cluster.
+pyspark==3.5.3
+delta-spark==3.2.1
+pandas>=2.0,<3
+openpyxl>=3.1
+requests>=2.31
+pytest>=8
+ruff>=0.6

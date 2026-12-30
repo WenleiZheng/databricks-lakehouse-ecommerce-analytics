@@ -9,18 +9,9 @@
 
 # COMMAND ----------
 
-dbutils.widgets.text("catalog", "main")
-dbutils.widgets.text("schema", "online_retail_lakehouse")
 dbutils.widgets.text("raw_dir", "dbfs:/tmp/online_retail_lakehouse/raw")
 
-catalog = dbutils.widgets.get("catalog")
-schema = dbutils.widgets.get("schema")
 raw_dir = dbutils.widgets.get("raw_dir")
-
-spark.sql(f"CREATE CATALOG IF NOT EXISTS {catalog}")
-spark.sql(f"CREATE SCHEMA IF NOT EXISTS {catalog}.{schema}")
-spark.sql(f"USE CATALOG {catalog}")
-spark.sql(f"USE SCHEMA {schema}")
 
 # COMMAND ----------
 

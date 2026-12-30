@@ -1,0 +1,20 @@
+{
+  "bronze_lines": 541909,
+  "valid_lines": 392692,
+  "excluded_lines": {
+    "cancellation": 9288,
+    "duplicate_line": 5192,
+    "missing_customer_id": 132220,
+    "non_positive_price": 1181,
+    "non_positive_quantity": 1336
+  },
+  "gross_revenue_gbp": 8887208.89,
+  "cancellations_with_customer_gbp": -611342.09,
+  "orders": 18532,
+  "customers": 4338,
+  "avg_order_value_gbp": 479.56,
+  "largest_line_gbp": 168469.6,
+  "month_1_retention": 0.1994,
+  "month_1_retention_cohorts": 10,
+  "quality_checks_passed": 5
+}

@@ -1,0 +1,7 @@
+[tool.ruff]
+line-length = 100
+# Databricks injects these names into every notebook.
+builtins = ["spark", "dbutils", "display"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
