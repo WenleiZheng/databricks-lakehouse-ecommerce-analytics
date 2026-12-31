@@ -9,13 +9,13 @@
 
 # COMMAND ----------
 
-dbutils.widgets.text("raw_dir", "dbfs:/tmp/online_retail_lakehouse/raw")
-
-raw_dir = dbutils.widgets.get("raw_dir")
+# MAGIC %pip install openpyxl requests
 
 # COMMAND ----------
 
-# MAGIC %pip install openpyxl requests
+dbutils.widgets.text("raw_dir", "dbfs:/tmp/online_retail_lakehouse/raw")
+
+raw_dir = dbutils.widgets.get("raw_dir")
 
 # COMMAND ----------
 

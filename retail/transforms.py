@@ -64,6 +64,7 @@ def classify_lines(bronze: DataFrame) -> DataFrame:
 
 
 def silver_orders(classified: DataFrame) -> DataFrame:
+    """Valid sales lines. Grain: one row per invoice line, not per order or invoice."""
     return (
         classified.filter(F.col("exclusion_reason").isNull())
         .drop("exclusion_reason")

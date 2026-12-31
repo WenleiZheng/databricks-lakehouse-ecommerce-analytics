@@ -33,6 +33,10 @@ cancel: the largest valid line, GBP 168,470, is an order (581483) that was cance
 later (C581484). Netting needs a matching rule between cancellations and sales, which the source
 does not provide.
 
+The cancellation figure is the raw sum of those lines, not a clean value of returned goods. It includes
+33 exact duplicate lines (GBP -2.7k). After removing them, GBP -137k is not merchandise: manual
+adjustments (-112k), postage and carriage (-11k), CRUK commission (-8k) and discounts (-6k).
+
 ## How it works
 
 ```mermaid
