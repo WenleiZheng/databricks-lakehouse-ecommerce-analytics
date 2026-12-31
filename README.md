@@ -5,6 +5,17 @@ December 2010 to December 2011), written so that every excluded line is accounte
 
 ![CI](https://github.com/WenleiZheng/databricks-lakehouse-ecommerce-analytics/actions/workflows/ci.yml/badge.svg)
 
+![Number of input lines that are valid sales or excluded, by exclusion reason](docs/line_accounting.png)
+
+## In 30 seconds
+
+| | |
+|---|---|
+| **Problem** | Sales figures are hard to trust when lines are dropped without a trace. |
+| **Approach** | A Bronze, Silver and Gold pipeline in PySpark and Delta Lake that gives each excluded line one reason. |
+| **Finding** | 392,692 of 541,909 lines are valid sales, and a missing customer id is the largest exclusion. |
+| **Limit** | It runs on local Spark and has not been verified on a Databricks workspace. |
+
 ## What the data says
 
 From [results/metrics.json](results/metrics.json), produced by `scripts/run_local.py`:
